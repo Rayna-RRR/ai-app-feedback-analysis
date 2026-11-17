@@ -94,9 +94,9 @@ AI 应用的用户反馈同时包含通用体验问题和 AI 特有体验问题�
 - 原脚本作为来源快照保留在 `scripts/ai_app_feedback_source/`；工作台顶层 `scripts/prepare_ai_app_reviews.py`、`scripts/label_quality_check.py` 和 `scripts/summarize_reviews.py` 提供可直接运行的准备、QA 与汇总流程。
 - 分类体系和优先级口径继续作为规则设计的来源；系统结果与原人工标签并列对照，不覆盖原标签。人工全流程约 1 小时的处理成本仍是工具化的直接动因。
 
-入口：[完整资料、来源映射与复现命令](https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/ai_app_feedback/README.md) · [工作台使用教程](https://github.com/Rayna-RRR/feedback-triage-agent/blob/0397271159926597a01b1fff5b640c76bb369090/docs/usage.md) · [线上临时预览](https://feedback-triage-agent.vercel.app/demo)。
+入口：[完整资料、来源映射与复现命令](https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/ai_app_feedback/README.md) · [工作台使用教程](https://github.com/Rayna-RRR/feedback-triage-agent/blob/0397271159926597a01b1fff5b640c76bb369090/docs/usage.md) · [Netlify 静态交互演示](https://rayna-release-feedback-workbench.netlify.app/)。
 
-本仓库继续保留原始资料、原分析和历史标签，作为来源与方法记录。公开评论缺少完整版本和观察窗口，只用于单批次分诊与方法展示，不能补造版本或时间用于发版前后比较。完整操作请按教程在本地进行；线上不保证任务读取或保存。
+本仓库继续保留原始资料、原分析和历史标签，作为来源与方法记录。公开评论缺少完整版本和观察窗口，只用于单批次分诊与方法展示，不能补造版本或时间用于发版前后比较。Netlify 演示使用预生成的验收样例，复核预览刷新后清除。完整操作请按教程在本地进行。
 
 ## 项目结构
 
